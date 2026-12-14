@@ -2,7 +2,7 @@
 
 How is Africa generating its electricity, which countries are moving to renewables, and where does Nigeria stand? This project analyses 25 years of electricity data for all 54 African countries. It uses K-Means clustering to group countries into electricity profiles and linear regression to measure how far each country's electricity use is from what its income would predict.
 
-![Africa electricity generation by source](images/africa_generation_mix.png)
+![Africa electricity generation by source](africa_generation_mix.png)
 
 ## Key findings
 
@@ -24,11 +24,11 @@ How is Africa generating its electricity, which countries are moving to renewabl
 
 | Electricity profiles (K-Means) | Income vs electricity per person |
 |---|---|
-| ![Clusters](images/country_clusters.png) | ![Regression](images/income_vs_electricity.png) |
+| ![Clusters](country_clusters.png) | ![Regression](income_vs_electricity.png) |
 
 | Electricity per person, 2024 | Change in renewables share, 2010–2024 |
 |---|---|
-| ![Per capita](images/per_capita_electricity.png) | ![Renewables change](images/renewables_change.png) |
+| ![Per capita](per_capita_electricity.png) | ![Renewables change](renewables_change.png) |
 
 ## Limitations
 
@@ -49,17 +49,17 @@ Python (pandas, NumPy, Matplotlib, Seaborn, scikit-learn: KMeans, PCA, LinearReg
 
 ```
 pip install -r requirements.txt
-jupyter notebook notebooks/africa_electricity_analysis.ipynb
+jupyter notebook africa_electricity_analysis.ipynb
 ```
 
-## Project structure
+## Project files
 
-```
-├── data/raw/owid-energy-data.csv              # Our World in Data energy dataset
-├── notebooks/africa_electricity_analysis.ipynb # full analysis with outputs
-├── images/                                     # charts used in this README
-└── requirements.txt
-```
+| File | Contents |
+|---|---|
+| `africa_electricity_analysis.ipynb` | Full analysis with outputs: data preparation, EDA, clustering and regression |
+| `owid-energy-data.csv` | Our World in Data energy dataset used in the analysis |
+| `*.png` | Charts used in this README |
+| `requirements.txt` | Python packages needed to run the notebook |
 
 ## Data source
 
